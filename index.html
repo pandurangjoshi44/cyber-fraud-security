@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Fraud Security</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+<header class="navbar">
+    <div class="logo">🔒 Cyber Fraud Security</div>
+</header>
+
+
+<div class="container">
+
+   
+    <section class="card">
+        <h2>What is Cyber Fraud?</h2>
+        <p>Cyber fraud refers to illegal activities carried out online to cheat people or steal personal/financial information.</p>
+        <h3>Types of Cyber Fraud</h3>
+        <ul>
+            <li>Phishing</li>
+            <li>OTP Fraud</li>
+            <li>Fake Calls</li>
+            <li>Online Shopping Scams</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Fraud Message Checker</h2>
+        <p>Paste any message (SMS, WhatsApp, Email) below to check for fraud:</p>
+        <form method="POST">
+            <textarea name="message" placeholder="Paste message here" required></textarea>
+            <br>
+            <button type="submit">Check Message</button>
+        </form>
+
+        {% if result %}
+        <div class="result {{ color }}">
+            {{ result }}
+        </div>
+        {% endif %}
+    </section>
+
+    
+    <section class="card">
+        <h2>Cyber Safety Tips</h2>
+        <ul>
+            <li>Never share OTP with anyone</li>
+            <li>Always check website URLs</li>
+            <li>Do not click unknown links</li>
+            <li>Verify callers before sharing information</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer class="footer">
+    &copy; 2026 Cyber Fraud Security | Demo Project
+</footer>
+
+</body>
+</html>
